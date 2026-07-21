@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Premium Form Styling (Floating Labels)
+   ========================================================================== */
+.premium-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1.2rem 1rem 0.6rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-dark);
+    background-color: var(--white);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02), var(--shadow-sm);
+    transition: var(--transition-smooth);
+    outline: none;
+}
+
+.form-input:hover {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02), var(--shadow-md);
+}
+
+.form-input:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 4px rgba(50, 160, 65, 0.1);
+    background-color: var(--white);
+}
+
+.form-label {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 1rem;
+    color: var(--text-light);
+    pointer-events: none;
+    transition: var(--transition-smooth);
+    transform-origin: left top;
+}
+
+/* Floating Label Magic */
+.form-input:focus~.form-label,
+.form-input:not(:placeholder-shown)~.form-label {
+    top: 0.4rem;
+    left: 0.8rem;
+    font-size: 0.75rem;
+    color: var(--primary-green);
+    font-weight: 600;
+    transform: translateY(-2px);
+}
+
+/* Specifically for textarea */
+textarea.form-input {
+    resize: vertical;
+    min-height: 120px;
+}

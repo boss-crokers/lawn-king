@@ -1,0 +1,37 @@
+<!-- 
+INSTRUCTIONS:
+1. Log in to your website editor or CMS for www.turfkinglawns.com.
+2. Locate the "Request Info" form in the sidebar (or the specific HTML block).
+3. Replace the entire <form>...</form> block with the code below.
+-->
+
+<form action="https://formspree.io/f/xgoowjpn" method="POST">
+    <div id="quick-contact">
+        <div id="request_form">
+            <!-- Hidden subject line for emails -->
+            <input type="hidden" name="_subject" value="New Submission from Turf King Website">
+
+            <label>Name</label><br>
+            <input type="text" id="request_name" name="name" required><br>
+
+            <label>Address</label><br>
+            <input type="text" id="request_address" name="address"><br>
+
+            <label>Town</label><br>
+            <input type="text" id="request_town" name="town"><br>
+
+            <label>Phone</label><br>
+            <input type="text" id="request_phone" name="phone"><br>
+
+            <label>Email</label><br>
+            <input type="email" id="request_email" name="email" required><br>
+
+            <label>Message</label><br>
+            <textarea id="request_comment" name="message" rows="5" cols="30"></textarea><br>
+
+            <!-- Submit Button (Uses your existing image) -->
+            <input type="image" src="/siteimages/submit.gif" alt="Submit"
+                style="border:none; margin:0px 0px 0px 150px;">
+        </div>
+    </div>
+</form>
