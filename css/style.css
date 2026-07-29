@@ -755,3 +755,16 @@ header .container {
     margin-bottom: 2rem;
   }
 }
+
+.musicpane-link {
+  color: #888;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  display: inline-block;
+}
+
+.musicpane-link:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6), 0 0 15px var(--primary-green);
+}
